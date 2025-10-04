@@ -1,0 +1,77 @@
+/* General Page Style */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Page Heading */
+h2 {
+    background-color: #0077b6;
+    color: white;
+    padding: 15px;
+    margin: 0;
+}
+
+/* Form Styling */
+form {
+    background: #ffffff;
+    padding: 20px;
+    margin: 20px auto;
+    width: 400px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+}
+
+textarea, input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+button {
+    background-color: #0077b6;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #023e8a;
+}
+
+/* Results Section */
+h3 {
+    margin-top: 20px;
+    color: #023e8a;
+}
+
+p {
+    font-size: 15px;
+    margin: 5px 0;
+}
+
+/* Map Styling */
+#map {
+    margin: 20px auto;
+    width: 80%;
+    height: 500px;
+    border: 2px solid #0077b6;
+    border-radius: 8px;
+}

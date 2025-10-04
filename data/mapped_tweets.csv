@@ -1,0 +1,501 @@
+id,text,location,lat,lon,flu_proba,created_at
+6499,I've been feeling really sick with flu all week. Anyone have any tips?,France,46.603354,1.8883335,0.9744477115672598,2025-10-02T04:58:22.357235
+1922,My grandma just passed away from flu. RIP,UK,54.7023545,-3.2765753,0.9768742177314759,2025-10-02T04:58:22.659369
+8285,My grandma just passed away from flu. RIP,France,46.603354,1.8883335,0.9768742177314759,2025-10-02T04:58:22.660371
+801,"I've just been diagnosed with flu, looking for support.",UK,54.7023545,-3.2765753,0.9817760282690927,2025-10-02T04:58:22.660371
+7886,Having a rough time dealing with flu.,South Africa,-28.8166236,24.991639,0.9876748096418181,2025-10-02T04:58:23.923445
+1221,"Ugh, I've had a flu all day. Anyone know any good remedies?",Australia,-24.7761086,134.755,0.9732780378763672,2025-10-02T04:58:28.189223
+795,Diagnosed with flu and really don't know what to do.,Australia,-24.7761086,134.755,0.9705634518097921,2025-10-02T04:58:28.190300
+4427,I can't believe I have flu.,France,46.603354,1.8883335,0.9848917335769743,2025-10-02T04:58:28.190300
+5818,"I've just been diagnosed with flu, looking for support.",Germany,51.1638175,10.4478313,0.9817760282690927,2025-10-02T04:58:29.204221
+5512,Finally got medication for my flu.,UK,54.7023545,-3.2765753,0.9787100152246726,2025-10-02T04:58:29.204221
+1227,Having a rough time dealing with flu.,Canada,61.0666922,-107.991707,0.9876748096418181,2025-10-02T04:58:30.135736
+6266,"I've just been diagnosed with flu, looking for support.",Australia,-24.7761086,134.755,0.9817760282690927,2025-10-02T04:58:30.135736
+6028,Finally got medication for my flu.,Brazil,-10.3333333,-53.2,0.9787100152246726,2025-10-02T04:58:31.880999
+2298,Finally got medication for my flu.,South Africa,-28.8166236,24.991639,0.9787100152246726,2025-10-02T04:58:31.882006
+9008,Does anyone know good treatments for flu?,Australia,-24.7761086,134.755,0.972437829689869,2025-10-02T04:58:31.882006
+439,"Ugh, I've had a flu all day. Anyone know any good remedies?",France,46.603354,1.8883335,0.9732780378763672,2025-10-02T04:58:31.882006
+6258,Having a rough time dealing with flu.,Canada,61.0666922,-107.991707,0.9876748096418181,2025-10-02T04:58:31.882006
+969,"This flu is getting worse each day, any suggestions?",USA,39.7837304,-100.445882,0.966994932264708,2025-10-02T04:58:33.620111
+9210,"This flu is getting worse each day, any suggestions?",UK,54.7023545,-3.2765753,0.966994932264708,2025-10-02T04:58:33.620111
+3208,"I've just been diagnosed with flu, looking for support.",Brazil,-10.3333333,-53.2,0.9817760282690927,2025-10-02T04:58:33.620111
+1777,Diagnosed with flu and really don't know what to do.,Australia,-24.7761086,134.755,0.9705634518097921,2025-10-02T04:58:33.620983
+2624,Diagnosed with flu and really don't know what to do.,USA,39.7837304,-100.445882,0.9705634518097921,2025-10-02T04:58:33.620983
+6455,Diagnosed with flu and really don't know what to do.,Japan,36.5748441,139.2394179,0.9705634518097921,2025-10-02T04:58:35.665192
+3704,Having a rough time dealing with flu.,Canada,61.0666922,-107.991707,0.9876748096418181,2025-10-02T04:58:35.665192
+9263,My flu symptoms are just unbearable.,Australia,-24.7761086,134.755,0.9836677060257492,2025-10-02T04:58:35.665192
+3277,My grandma just passed away from flu. RIP,UK,54.7023545,-3.2765753,0.9768742177314759,2025-10-02T04:58:35.666189
+4903,Having a rough time dealing with flu.,Brazil,-10.3333333,-53.2,0.9876748096418181,2025-10-02T04:58:35.666189
+2574,Anyone else suffering from flu lately?,UK,54.7023545,-3.2765753,0.9813140457865343,2025-10-02T04:58:35.666189
+8463,Finally got medication for my flu.,India,22.3511148,78.6677428,0.9787100152246726,2025-10-02T04:58:38.767361
+3164,Just got diagnosed with flu. Anyone have any advice?,South Africa,-28.8166236,24.991639,0.9846049662686945,2025-10-02T04:58:38.767361
+3619,Anyone else suffering from flu lately?,South Africa,-28.8166236,24.991639,0.9813140457865343,2025-10-02T04:58:38.767361
+2357,"I've just been diagnosed with flu, looking for support.",South Africa,-28.8166236,24.991639,0.9817760282690927,2025-10-02T04:58:38.767361
+4239,My flu symptoms are just unbearable.,UK,54.7023545,-3.2765753,0.9836677060257492,2025-10-02T04:58:38.768348
+8369,Having a rough time dealing with flu.,South Africa,-28.8166236,24.991639,0.9876748096418181,2025-10-02T04:58:38.768348
+3952,"I've just been diagnosed with flu, looking for support.",USA,39.7837304,-100.445882,0.9817760282690927,2025-10-02T04:58:38.768348
+9452,"This flu is getting worse each day, any suggestions?",France,46.603354,1.8883335,0.966994932264708,2025-10-02T04:58:38.768348
+287,I've been feeling really sick with flu all week. Anyone have any tips?,Japan,36.5748441,139.2394179,0.9744477115672598,2025-10-02T04:58:38.768348
+4421,"I've just been diagnosed with flu, looking for support.",Australia,-24.7761086,134.755,0.9817760282690927,2025-10-02T04:58:38.768348
+3996,Does anyone know good treatments for flu?,USA,39.7837304,-100.445882,0.972437829689869,2025-10-02T04:58:38.768348
+625,My grandma just passed away from flu. RIP,USA,39.7837304,-100.445882,0.9768742177314759,2025-10-02T04:58:38.768348
+5642,Does anyone know good treatments for flu?,Germany,51.1638175,10.4478313,0.972437829689869,2025-10-02T04:58:38.769345
+9113,I can't believe I have flu.,India,22.3511148,78.6677428,0.9848917335769743,2025-10-02T04:58:38.769345
+2035,Does anyone know good treatments for flu?,Japan,36.5748441,139.2394179,0.972437829689869,2025-10-02T04:58:38.769345
+6175,My grandma just passed away from flu. RIP,Brazil,-10.3333333,-53.2,0.9768742177314759,2025-10-02T04:58:38.769345
+9247,Anyone else suffering from flu lately?,Japan,36.5748441,139.2394179,0.9813140457865343,2025-10-02T04:58:38.769345
+6845,Just got diagnosed with flu. Anyone have any advice?,Germany,51.1638175,10.4478313,0.9846049662686945,2025-10-02T04:58:38.769345
+9517,My grandma just passed away from flu. RIP,UK,54.7023545,-3.2765753,0.9768742177314759,2025-10-02T04:58:38.769345
+1844,I've been feeling really sick with flu all week. Anyone have any tips?,Brazil,-10.3333333,-53.2,0.9744477115672598,2025-10-02T04:58:38.769345
+7528,Finally got medication for my flu.,USA,39.7837304,-100.445882,0.9787100152246726,2025-10-02T04:58:38.769345
+4810,Finally got medication for my flu.,Australia,-24.7761086,134.755,0.9787100152246726,2025-10-02T04:58:38.770359
+8390,Diagnosed with flu and really don't know what to do.,UK,54.7023545,-3.2765753,0.9705634518097921,2025-10-02T04:58:38.770359
+7427,Does anyone know good treatments for flu?,Canada,61.0666922,-107.991707,0.972437829689869,2025-10-02T04:58:38.770359
+3779,Having a rough time dealing with flu.,UK,54.7023545,-3.2765753,0.9876748096418181,2025-10-02T04:58:38.770359
+7560,My grandma just passed away from flu. RIP,India,22.3511148,78.6677428,0.9768742177314759,2025-10-02T04:58:38.770359
+2974,Anyone else suffering from flu lately?,India,22.3511148,78.6677428,0.9813140457865343,2025-10-02T04:58:38.770359
+9028,Does anyone know good treatments for flu?,France,46.603354,1.8883335,0.972437829689869,2025-10-02T04:58:38.770359
+5269,Finally got medication for my flu.,Canada,61.0666922,-107.991707,0.9787100152246726,2025-10-02T04:58:38.770359
+3297,Anyone else suffering from flu lately?,USA,39.7837304,-100.445882,0.9813140457865343,2025-10-02T04:58:38.771347
+7022,"Ugh, I've had a flu all day. Anyone know any good remedies?",UK,54.7023545,-3.2765753,0.9732780378763672,2025-10-02T04:58:38.771347
+6973,Having a rough time dealing with flu.,Australia,-24.7761086,134.755,0.9876748096418181,2025-10-02T04:58:38.771347
+4201,"Ugh, I've had a flu all day. Anyone know any good remedies?",UK,54.7023545,-3.2765753,0.9732780378763672,2025-10-02T04:58:38.771347
+1006,I can't believe I have flu.,UK,54.7023545,-3.2765753,0.9848917335769743,2025-10-02T04:58:38.771347
+4663,"This flu is getting worse each day, any suggestions?",UK,54.7023545,-3.2765753,0.966994932264708,2025-10-02T04:58:38.771347
+2516,Just got diagnosed with flu. Anyone have any advice?,South Africa,-28.8166236,24.991639,0.9846049662686945,2025-10-02T04:58:38.771347
+4653,I can't believe I have flu.,Canada,61.0666922,-107.991707,0.9848917335769743,2025-10-02T04:58:38.771347
+4340,Finally got medication for my flu.,South Africa,-28.8166236,24.991639,0.9787100152246726,2025-10-02T04:58:38.772351
+2922,I've been feeling really sick with flu all week. Anyone have any tips?,Canada,61.0666922,-107.991707,0.9744477115672598,2025-10-02T04:58:38.772351
+7134,"This flu is getting worse each day, any suggestions?",USA,39.7837304,-100.445882,0.966994932264708,2025-10-02T04:58:38.772351
+9027,Does anyone know good treatments for flu?,USA,39.7837304,-100.445882,0.972437829689869,2025-10-02T04:58:38.772351
+492,"Doctor prescribed me new flu medication, hoping it helps.",France,46.603354,1.8883335,0.9700850725625083,2025-10-02T04:58:38.772351
+6108,I can't believe I have flu.,Germany,51.1638175,10.4478313,0.9848917335769743,2025-10-02T04:58:38.772351
+2400,Anyone else suffering from flu lately?,Germany,51.1638175,10.4478313,0.9813140457865343,2025-10-02T04:58:38.772351
+6353,My grandma just passed away from flu. RIP,Australia,-24.7761086,134.755,0.9768742177314759,2025-10-02T04:58:38.772351
+7982,"This flu is getting worse each day, any suggestions?",France,46.603354,1.8883335,0.966994932264708,2025-10-02T04:58:38.772351
+2486,Anyone else suffering from flu lately?,France,46.603354,1.8883335,0.9813140457865343,2025-10-02T04:58:38.773359
+206,Just got diagnosed with flu. Anyone have any advice?,Brazil,-10.3333333,-53.2,0.9846049662686945,2025-10-02T04:58:38.773359
+1703,"Doctor prescribed me new flu medication, hoping it helps.",Germany,51.1638175,10.4478313,0.9700850725625083,2025-10-02T04:58:38.773359
+8822,I can't believe I have flu.,South Africa,-28.8166236,24.991639,0.9848917335769743,2025-10-02T04:58:38.773359
+4366,"Ugh, I've had a flu all day. Anyone know any good remedies?",USA,39.7837304,-100.445882,0.9732780378763672,2025-10-02T04:58:38.773359
+4503,My flu symptoms are just unbearable.,UK,54.7023545,-3.2765753,0.9836677060257492,2025-10-02T04:58:38.773359
+7734,"I've just been diagnosed with flu, looking for support.",Australia,-24.7761086,134.755,0.9817760282690927,2025-10-02T04:58:38.773359
+2937,My grandma just passed away from flu. RIP,UK,54.7023545,-3.2765753,0.9768742177314759,2025-10-02T04:58:38.773359
+3050,Anyone else suffering from flu lately?,UK,54.7023545,-3.2765753,0.9813140457865343,2025-10-02T04:58:38.774356
+985,Just got diagnosed with flu. Anyone have any advice?,Brazil,-10.3333333,-53.2,0.9846049662686945,2025-10-02T04:58:38.774356
+9938,Anyone else suffering from flu lately?,India,22.3511148,78.6677428,0.9813140457865343,2025-10-02T04:58:38.774356
+6315,My grandma just passed away from flu. RIP,South Africa,-28.8166236,24.991639,0.9768742177314759,2025-10-02T04:58:38.774356
+1621,I've been feeling really sick with flu all week. Anyone have any tips?,Canada,61.0666922,-107.991707,0.9744477115672598,2025-10-02T04:58:38.774356
+7093,Just got diagnosed with flu. Anyone have any advice?,France,46.603354,1.8883335,0.9846049662686945,2025-10-02T04:58:38.774356
+6209,I can't believe I have flu.,USA,39.7837304,-100.445882,0.9848917335769743,2025-10-02T04:58:38.774356
+3210,Diagnosed with flu and really don't know what to do.,Japan,36.5748441,139.2394179,0.9705634518097921,2025-10-02T04:58:38.774356
+6124,"Ugh, I've had a flu all day. Anyone know any good remedies?",Canada,61.0666922,-107.991707,0.9732780378763672,2025-10-02T04:58:38.775346
+3358,Does anyone know good treatments for flu?,Australia,-24.7761086,134.755,0.972437829689869,2025-10-02T04:58:38.775346
+3161,"This flu is getting worse each day, any suggestions?",USA,39.7837304,-100.445882,0.966994932264708,2025-10-02T04:58:38.775346
+425,"Doctor prescribed me new flu medication, hoping it helps.",UK,54.7023545,-3.2765753,0.9700850725625083,2025-10-02T04:58:38.775346
+4587,My flu symptoms are just unbearable.,South Africa,-28.8166236,24.991639,0.9836677060257492,2025-10-02T04:58:38.775346
+6806,Diagnosed with flu and really don't know what to do.,South Africa,-28.8166236,24.991639,0.9705634518097921,2025-10-02T04:58:38.775346
+2638,I've been feeling really sick with flu all week. Anyone have any tips?,Brazil,-10.3333333,-53.2,0.9744477115672598,2025-10-02T04:58:38.775346
+701,"Ugh, I've had a flu all day. Anyone know any good remedies?",South Africa,-28.8166236,24.991639,0.9732780378763672,2025-10-02T04:58:38.775346
+117,I can't believe I have flu.,Brazil,-10.3333333,-53.2,0.9848917335769743,2025-10-02T04:58:38.775346
+4771,My grandma just passed away from flu. RIP,Brazil,-10.3333333,-53.2,0.9768742177314759,2025-10-02T04:58:38.776357
+4899,I've been feeling really sick with flu all week. Anyone have any tips?,France,46.603354,1.8883335,0.9744477115672598,2025-10-02T04:58:38.776357
+9076,Does anyone know good treatments for flu?,Brazil,-10.3333333,-53.2,0.972437829689869,2025-10-02T04:58:38.776357
+7364,Having a rough time dealing with flu.,India,22.3511148,78.6677428,0.9876748096418181,2025-10-02T04:58:38.776357
+6792,I can't believe I have flu.,USA,39.7837304,-100.445882,0.9848917335769743,2025-10-02T04:58:38.777350
+1904,Anyone else suffering from flu lately?,Japan,36.5748441,139.2394179,0.9813140457865343,2025-10-02T04:58:38.777350
+9471,Having a rough time dealing with flu.,South Africa,-28.8166236,24.991639,0.9876748096418181,2025-10-02T04:58:38.777350
+9050,My grandma just passed away from flu. RIP,South Africa,-28.8166236,24.991639,0.9768742177314759,2025-10-02T04:58:38.777350
+4719,Having a rough time dealing with flu.,Germany,51.1638175,10.4478313,0.9876748096418181,2025-10-02T04:58:38.777350
+856,My flu symptoms are just unbearable.,Canada,61.0666922,-107.991707,0.9836677060257492,2025-10-02T04:58:38.777350
+773,Having a rough time dealing with flu.,USA,39.7837304,-100.445882,0.9876748096418181,2025-10-02T04:58:38.777350
+7280,Just got diagnosed with flu. Anyone have any advice?,Japan,36.5748441,139.2394179,0.9846049662686945,2025-10-02T04:58:38.777350
+2661,Anyone else suffering from flu lately?,South Africa,-28.8166236,24.991639,0.9813140457865343,2025-10-02T04:58:38.778350
+5192,"I've just been diagnosed with flu, looking for support.",South Africa,-28.8166236,24.991639,0.9817760282690927,2025-10-02T04:58:38.778350
+6994,Does anyone know good treatments for flu?,Japan,36.5748441,139.2394179,0.972437829689869,2025-10-02T04:58:38.778350
+2122,Anyone else suffering from flu lately?,South Africa,-28.8166236,24.991639,0.9813140457865343,2025-10-02T04:58:38.778350
+9175,Finally got medication for my flu.,Brazil,-10.3333333,-53.2,0.9787100152246726,2025-10-02T04:58:38.778350
+3590,Just got diagnosed with flu. Anyone have any advice?,France,46.603354,1.8883335,0.9846049662686945,2025-10-02T04:58:38.778350
+1661,I've been feeling really sick with flu all week. Anyone have any tips?,France,46.603354,1.8883335,0.9744477115672598,2025-10-02T04:58:38.778350
+6303,"I've just been diagnosed with flu, looking for support.",USA,39.7837304,-100.445882,0.9817760282690927,2025-10-02T04:58:38.778350
+6606,My flu symptoms are just unbearable.,Brazil,-10.3333333,-53.2,0.9836677060257492,2025-10-02T04:58:38.779345
+5470,My grandma just passed away from flu. RIP,Australia,-24.7761086,134.755,0.9768742177314759,2025-10-02T04:58:38.779345
+4084,"Ugh, I've had a flu all day. Anyone know any good remedies?",France,46.603354,1.8883335,0.9732780378763672,2025-10-02T04:58:38.779345
+8762,"Ugh, I've had a flu all day. Anyone know any good remedies?",Brazil,-10.3333333,-53.2,0.9732780378763672,2025-10-02T04:58:38.779345
+5324,"I've just been diagnosed with flu, looking for support.",Brazil,-10.3333333,-53.2,0.9817760282690927,2025-10-02T04:58:38.779345
+5995,Does anyone know good treatments for flu?,UK,54.7023545,-3.2765753,0.972437829689869,2025-10-02T04:58:38.779345
+2158,Having a rough time dealing with flu.,Canada,61.0666922,-107.991707,0.9876748096418181,2025-10-02T04:58:38.779345
+895,"Ugh, I've had a flu all day. Anyone know any good remedies?",Brazil,-10.3333333,-53.2,0.9732780378763672,2025-10-02T04:58:38.779345
+5628,"Ugh, I've had a flu all day. Anyone know any good remedies?",Brazil,-10.3333333,-53.2,0.9732780378763672,2025-10-02T04:58:38.780344
+6055,My flu symptoms are just unbearable.,Brazil,-10.3333333,-53.2,0.9836677060257492,2025-10-02T04:58:38.780344
+5623,My grandma just passed away from flu. RIP,India,22.3511148,78.6677428,0.9768742177314759,2025-10-02T04:58:38.780344
+4964,Having a rough time dealing with flu.,USA,39.7837304,-100.445882,0.9876748096418181,2025-10-02T04:58:38.780344
+705,Does anyone know good treatments for flu?,Australia,-24.7761086,134.755,0.972437829689869,2025-10-02T04:58:38.780344
+3850,My flu symptoms are just unbearable.,Japan,36.5748441,139.2394179,0.9836677060257492,2025-10-02T04:58:38.780344
+1557,Does anyone know good treatments for flu?,Brazil,-10.3333333,-53.2,0.972437829689869,2025-10-02T04:58:38.780344
+2509,My flu symptoms are just unbearable.,USA,39.7837304,-100.445882,0.9836677060257492,2025-10-02T04:58:38.781354
+1452,Just got diagnosed with flu. Anyone have any advice?,France,46.603354,1.8883335,0.9846049662686945,2025-10-02T04:58:38.781354
+3805,My flu symptoms are just unbearable.,Japan,36.5748441,139.2394179,0.9836677060257492,2025-10-02T04:58:38.781354
+336,Does anyone know good treatments for flu?,USA,39.7837304,-100.445882,0.972437829689869,2025-10-02T04:58:38.781354
+285,"I've just been diagnosed with flu, looking for support.",India,22.3511148,78.6677428,0.9817760282690927,2025-10-02T04:58:38.781354
+7017,Anyone else suffering from flu lately?,Canada,61.0666922,-107.991707,0.9813140457865343,2025-10-02T04:58:38.781354
+1198,Just got diagnosed with flu. Anyone have any advice?,India,22.3511148,78.6677428,0.9846049662686945,2025-10-02T04:58:38.781354
+455,"Doctor prescribed me new flu medication, hoping it helps.",France,46.603354,1.8883335,0.9700850725625083,2025-10-02T04:58:38.781354
+2814,Just got diagnosed with flu. Anyone have any advice?,France,46.603354,1.8883335,0.9846049662686945,2025-10-02T04:58:38.782348
+2425,Anyone else suffering from flu lately?,South Africa,-28.8166236,24.991639,0.9813140457865343,2025-10-02T04:58:38.782348
+4727,"Ugh, I've had a flu all day. Anyone know any good remedies?",Australia,-24.7761086,134.755,0.9732780378763672,2025-10-02T04:58:38.782348
+2501,I can't believe I have flu.,Japan,36.5748441,139.2394179,0.9848917335769743,2025-10-02T04:58:38.782348
+1933,I've been feeling really sick with flu all week. Anyone have any tips?,USA,39.7837304,-100.445882,0.9744477115672598,2025-10-02T04:58:38.782348
+25,My flu symptoms are just unbearable.,Canada,61.0666922,-107.991707,0.9836677060257492,2025-10-02T04:58:38.782348
+2530,"I've just been diagnosed with flu, looking for support.",Brazil,-10.3333333,-53.2,0.9817760282690927,2025-10-02T04:58:38.782348
+2065,Finally got medication for my flu.,South Africa,-28.8166236,24.991639,0.9787100152246726,2025-10-02T04:58:38.782348
+9179,"I've just been diagnosed with flu, looking for support.",India,22.3511148,78.6677428,0.9817760282690927,2025-10-02T04:58:38.782348
+7693,"I've just been diagnosed with flu, looking for support.",Germany,51.1638175,10.4478313,0.9817760282690927,2025-10-02T04:58:38.783345
+6646,My flu symptoms are just unbearable.,France,46.603354,1.8883335,0.9836677060257492,2025-10-02T04:58:38.783345
+2537,"Doctor prescribed me new flu medication, hoping it helps.",France,46.603354,1.8883335,0.9700850725625083,2025-10-02T04:58:38.783345
+8438,Finally got medication for my flu.,India,22.3511148,78.6677428,0.9787100152246726,2025-10-02T04:58:38.783345
+485,"I've just been diagnosed with flu, looking for support.",South Africa,-28.8166236,24.991639,0.9817760282690927,2025-10-02T04:58:38.783345
+521,Diagnosed with flu and really don't know what to do.,South Africa,-28.8166236,24.991639,0.9705634518097921,2025-10-02T04:58:38.783345
+6997,"Ugh, I've had a flu all day. Anyone know any good remedies?",Australia,-24.7761086,134.755,0.9732780378763672,2025-10-02T04:58:38.783345
+4101,My flu symptoms are just unbearable.,Brazil,-10.3333333,-53.2,0.9836677060257492,2025-10-02T04:58:38.783345
+892,"I've just been diagnosed with flu, looking for support.",Germany,51.1638175,10.4478313,0.9817760282690927,2025-10-02T04:58:38.784345
+4501,"This flu is getting worse each day, any suggestions?",Japan,36.5748441,139.2394179,0.966994932264708,2025-10-02T04:58:38.784345
+2749,My flu symptoms are just unbearable.,India,22.3511148,78.6677428,0.9836677060257492,2025-10-02T04:58:38.784345
+1892,"This flu is getting worse each day, any suggestions?",USA,39.7837304,-100.445882,0.966994932264708,2025-10-02T04:58:38.784345
+2106,Having a rough time dealing with flu.,Japan,36.5748441,139.2394179,0.9876748096418181,2025-10-02T04:58:38.784345
+4333,Diagnosed with flu and really don't know what to do.,Australia,-24.7761086,134.755,0.9705634518097921,2025-10-02T04:58:38.784345
+8201,Just got diagnosed with flu. Anyone have any advice?,Germany,51.1638175,10.4478313,0.9846049662686945,2025-10-02T04:58:38.784345
+8349,"I've just been diagnosed with flu, looking for support.",Germany,51.1638175,10.4478313,0.9817760282690927,2025-10-02T04:58:38.784345
+4835,My flu symptoms are just unbearable.,Canada,61.0666922,-107.991707,0.9836677060257492,2025-10-02T04:58:38.785347
+8588,Just got diagnosed with flu. Anyone have any advice?,Canada,61.0666922,-107.991707,0.9846049662686945,2025-10-02T04:58:38.785347
+1842,Diagnosed with flu and really don't know what to do.,UK,54.7023545,-3.2765753,0.9705634518097921,2025-10-02T04:58:38.785347
+545,I've been feeling really sick with flu all week. Anyone have any tips?,South Africa,-28.8166236,24.991639,0.9744477115672598,2025-10-02T04:58:38.785347
+2404,"I've just been diagnosed with flu, looking for support.",UK,54.7023545,-3.2765753,0.9817760282690927,2025-10-02T04:58:38.785347
+596,"Ugh, I've had a flu all day. Anyone know any good remedies?",South Africa,-28.8166236,24.991639,0.9732780378763672,2025-10-02T04:58:38.785347
+9549,I can't believe I have flu.,Brazil,-10.3333333,-53.2,0.9848917335769743,2025-10-02T04:58:38.785347
+120,"Doctor prescribed me new flu medication, hoping it helps.",Brazil,-10.3333333,-53.2,0.9700850725625083,2025-10-02T04:58:38.785347
+9969,I've been feeling really sick with flu all week. Anyone have any tips?,India,22.3511148,78.6677428,0.9744477115672598,2025-10-02T04:58:38.785347
+4603,Having a rough time dealing with flu.,Germany,51.1638175,10.4478313,0.9876748096418181,2025-10-02T04:58:38.786346
+4861,My grandma just passed away from flu. RIP,UK,54.7023545,-3.2765753,0.9768742177314759,2025-10-02T04:58:38.786346
+2575,"I've just been diagnosed with flu, looking for support.",Canada,61.0666922,-107.991707,0.9817760282690927,2025-10-02T04:58:38.786346
+5405,I can't believe I have flu.,Brazil,-10.3333333,-53.2,0.9848917335769743,2025-10-02T04:58:38.786346
+6346,Does anyone know good treatments for flu?,USA,39.7837304,-100.445882,0.972437829689869,2025-10-02T04:58:38.786346
+2622,Anyone else suffering from flu lately?,Germany,51.1638175,10.4478313,0.9813140457865343,2025-10-02T04:58:38.786346
+2752,My flu symptoms are just unbearable.,Canada,61.0666922,-107.991707,0.9836677060257492,2025-10-02T04:58:38.786346
+3065,"Ugh, I've had a flu all day. Anyone know any good remedies?",Australia,-24.7761086,134.755,0.9732780378763672,2025-10-02T04:58:38.786346
+8627,"Ugh, I've had a flu all day. Anyone know any good remedies?",Brazil,-10.3333333,-53.2,0.9732780378763672,2025-10-02T04:58:38.786346
+4223,I can't believe I have flu.,USA,39.7837304,-100.445882,0.9848917335769743,2025-10-02T04:58:38.787349
+6553,"Doctor prescribed me new flu medication, hoping it helps.",Japan,36.5748441,139.2394179,0.9700850725625083,2025-10-02T04:58:38.787349
+7656,Having a rough time dealing with flu.,India,22.3511148,78.6677428,0.9876748096418181,2025-10-02T04:58:38.787349
+4118,My grandma just passed away from flu. RIP,USA,39.7837304,-100.445882,0.9768742177314759,2025-10-02T04:58:38.787349
+9245,Finally got medication for my flu.,India,22.3511148,78.6677428,0.9787100152246726,2025-10-02T04:58:38.787349
+5737,I've been feeling really sick with flu all week. Anyone have any tips?,UK,54.7023545,-3.2765753,0.9744477115672598,2025-10-02T04:58:38.787349
+23,Finally got medication for my flu.,Canada,61.0666922,-107.991707,0.9787100152246726,2025-10-02T04:58:38.787349
+5363,"This flu is getting worse each day, any suggestions?",UK,54.7023545,-3.2765753,0.966994932264708,2025-10-02T04:58:38.787349
+9756,Having a rough time dealing with flu.,Australia,-24.7761086,134.755,0.9876748096418181,2025-10-02T04:58:38.787349
+8473,"Doctor prescribed me new flu medication, hoping it helps.",South Africa,-28.8166236,24.991639,0.9700850725625083,2025-10-02T04:58:38.788345
+8284,I can't believe I have flu.,Brazil,-10.3333333,-53.2,0.9848917335769743,2025-10-02T04:58:38.788345
+7306,"Ugh, I've had a flu all day. Anyone know any good remedies?",USA,39.7837304,-100.445882,0.9732780378763672,2025-10-02T04:58:38.788345
+8467,I've been feeling really sick with flu all week. Anyone have any tips?,South Africa,-28.8166236,24.991639,0.9744477115672598,2025-10-02T04:58:38.788345
+5190,My flu symptoms are just unbearable.,UK,54.7023545,-3.2765753,0.9836677060257492,2025-10-02T04:58:38.788345
+9397,I can't believe I have flu.,India,22.3511148,78.6677428,0.9848917335769743,2025-10-02T04:58:38.788345
+4063,My grandma just passed away from flu. RIP,Canada,61.0666922,-107.991707,0.9768742177314759,2025-10-02T04:58:38.788345
+8969,"I've just been diagnosed with flu, looking for support.",Australia,-24.7761086,134.755,0.9817760282690927,2025-10-02T04:58:38.788345
+8823,My flu symptoms are just unbearable.,Canada,61.0666922,-107.991707,0.9836677060257492,2025-10-02T04:58:38.788345
+3250,"Ugh, I've had a flu all day. Anyone know any good remedies?",Canada,61.0666922,-107.991707,0.9732780378763672,2025-10-02T04:58:38.789346
+5559,"Ugh, I've had a flu all day. Anyone know any good remedies?",South Africa,-28.8166236,24.991639,0.9732780378763672,2025-10-02T04:58:38.789346
+4482,I've been feeling really sick with flu all week. Anyone have any tips?,UK,54.7023545,-3.2765753,0.9744477115672598,2025-10-02T04:58:38.789346
+7227,"Ugh, I've had a flu all day. Anyone know any good remedies?",Germany,51.1638175,10.4478313,0.9732780378763672,2025-10-02T04:58:38.789346
+2855,Diagnosed with flu and really don't know what to do.,Germany,51.1638175,10.4478313,0.9705634518097921,2025-10-02T04:58:38.789346
+9699,"Doctor prescribed me new flu medication, hoping it helps.",Australia,-24.7761086,134.755,0.9700850725625083,2025-10-02T04:58:38.789346
+4087,I can't believe I have flu.,Japan,36.5748441,139.2394179,0.9848917335769743,2025-10-02T04:58:38.789346
+5501,Diagnosed with flu and really don't know what to do.,India,22.3511148,78.6677428,0.9705634518097921,2025-10-02T04:58:38.789346
+5930,Does anyone know good treatments for flu?,Japan,36.5748441,139.2394179,0.972437829689869,2025-10-02T04:58:38.789346
+5345,My flu symptoms are just unbearable.,South Africa,-28.8166236,24.991639,0.9836677060257492,2025-10-02T04:58:38.790346
+2418,"I've just been diagnosed with flu, looking for support.",India,22.3511148,78.6677428,0.9817760282690927,2025-10-02T04:58:38.790346
+8575,Having a rough time dealing with flu.,Brazil,-10.3333333,-53.2,0.9876748096418181,2025-10-02T04:58:38.790346
+8888,Does anyone know good treatments for flu?,India,22.3511148,78.6677428,0.972437829689869,2025-10-02T04:58:38.790346
+5215,Diagnosed with flu and really don't know what to do.,USA,39.7837304,-100.445882,0.9705634518097921,2025-10-02T04:58:38.790346
+950,"Ugh, I've had a flu all day. Anyone know any good remedies?",Australia,-24.7761086,134.755,0.9732780378763672,2025-10-02T04:58:38.790346
+5390,Finally got medication for my flu.,UK,54.7023545,-3.2765753,0.9787100152246726,2025-10-02T04:58:38.790346
+459,Diagnosed with flu and really don't know what to do.,Japan,36.5748441,139.2394179,0.9705634518097921,2025-10-02T04:58:38.790346
+1916,Just got diagnosed with flu. Anyone have any advice?,Japan,36.5748441,139.2394179,0.9846049662686945,2025-10-02T04:58:38.790346
+1056,My grandma just passed away from flu. RIP,Brazil,-10.3333333,-53.2,0.9768742177314759,2025-10-02T04:58:38.791357
+4607,"Doctor prescribed me new flu medication, hoping it helps.",South Africa,-28.8166236,24.991639,0.9700850725625083,2025-10-02T04:58:38.791357
+254,I can't believe I have flu.,USA,39.7837304,-100.445882,0.9848917335769743,2025-10-02T04:58:38.791357
+651,Diagnosed with flu and really don't know what to do.,Japan,36.5748441,139.2394179,0.9705634518097921,2025-10-02T04:58:38.791357
+6719,Does anyone know good treatments for flu?,Australia,-24.7761086,134.755,0.972437829689869,2025-10-02T04:58:38.791357
+392,I can't believe I have flu.,UK,54.7023545,-3.2765753,0.9848917335769743,2025-10-02T04:58:38.791357
+5380,Does anyone know good treatments for flu?,Japan,36.5748441,139.2394179,0.972437829689869,2025-10-02T04:58:38.791357
+3348,My grandma just passed away from flu. RIP,Brazil,-10.3333333,-53.2,0.9768742177314759,2025-10-02T04:58:38.791357
+2915,Having a rough time dealing with flu.,India,22.3511148,78.6677428,0.9876748096418181,2025-10-02T04:58:38.791357
+3446,"Ugh, I've had a flu all day. Anyone know any good remedies?",UK,54.7023545,-3.2765753,0.9732780378763672,2025-10-02T04:58:38.792347
+3445,Diagnosed with flu and really don't know what to do.,South Africa,-28.8166236,24.991639,0.9705634518097921,2025-10-02T04:58:38.792347
+9429,"This flu is getting worse each day, any suggestions?",Australia,-24.7761086,134.755,0.966994932264708,2025-10-02T04:58:38.792347
+7718,"I've just been diagnosed with flu, looking for support.",Japan,36.5748441,139.2394179,0.9817760282690927,2025-10-02T04:58:38.792347
+3562,I can't believe I have flu.,USA,39.7837304,-100.445882,0.9848917335769743,2025-10-02T04:58:38.792347
+4824,Finally got medication for my flu.,Australia,-24.7761086,134.755,0.9787100152246726,2025-10-02T04:58:38.792347
+2923,Having a rough time dealing with flu.,Canada,61.0666922,-107.991707,0.9876748096418181,2025-10-02T04:58:38.792347
+4053,I've been feeling really sick with flu all week. Anyone have any tips?,Brazil,-10.3333333,-53.2,0.9744477115672598,2025-10-02T04:58:38.792347
+8521,Does anyone know good treatments for flu?,France,46.603354,1.8883335,0.972437829689869,2025-10-02T04:58:38.792347
+6564,My flu symptoms are just unbearable.,South Africa,-28.8166236,24.991639,0.9836677060257492,2025-10-02T04:58:38.793345
+7544,"I've just been diagnosed with flu, looking for support.",Japan,36.5748441,139.2394179,0.9817760282690927,2025-10-02T04:58:38.793345
+6612,Having a rough time dealing with flu.,Japan,36.5748441,139.2394179,0.9876748096418181,2025-10-02T04:58:38.793345
+5855,"I've just been diagnosed with flu, looking for support.",India,22.3511148,78.6677428,0.9817760282690927,2025-10-02T04:58:38.793345
+1894,Does anyone know good treatments for flu?,Australia,-24.7761086,134.755,0.972437829689869,2025-10-02T04:58:38.793345
+7572,"I've just been diagnosed with flu, looking for support.",Germany,51.1638175,10.4478313,0.9817760282690927,2025-10-02T04:58:38.793345
+9641,"I've just been diagnosed with flu, looking for support.",UK,54.7023545,-3.2765753,0.9817760282690927,2025-10-02T04:58:38.793345
+4483,Just got diagnosed with flu. Anyone have any advice?,Germany,51.1638175,10.4478313,0.9846049662686945,2025-10-02T04:58:38.793345
+4746,I can't believe I have flu.,Canada,61.0666922,-107.991707,0.9848917335769743,2025-10-02T04:58:38.793345
+8798,"This flu is getting worse each day, any suggestions?",South Africa,-28.8166236,24.991639,0.966994932264708,2025-10-02T04:58:38.794361
+493,Anyone else suffering from flu lately?,Australia,-24.7761086,134.755,0.9813140457865343,2025-10-02T04:58:38.794361
+5703,Having a rough time dealing with flu.,Germany,51.1638175,10.4478313,0.9876748096418181,2025-10-02T04:58:38.794361
+9259,"I've just been diagnosed with flu, looking for support.",USA,39.7837304,-100.445882,0.9817760282690927,2025-10-02T04:58:38.794361
+831,Anyone else suffering from flu lately?,India,22.3511148,78.6677428,0.9813140457865343,2025-10-02T04:58:38.794361
+7994,Diagnosed with flu and really don't know what to do.,India,22.3511148,78.6677428,0.9705634518097921,2025-10-02T04:58:38.794361
+2261,I can't believe I have flu.,USA,39.7837304,-100.445882,0.9848917335769743,2025-10-02T04:58:38.794361
+4791,Does anyone know good treatments for flu?,UK,54.7023545,-3.2765753,0.972437829689869,2025-10-02T04:58:38.794361
+9173,Just got diagnosed with flu. Anyone have any advice?,France,46.603354,1.8883335,0.9846049662686945,2025-10-02T04:58:38.794361
+4039,I've been feeling really sick with flu all week. Anyone have any tips?,UK,54.7023545,-3.2765753,0.9744477115672598,2025-10-02T04:58:38.795352
+3424,"I've just been diagnosed with flu, looking for support.",Japan,36.5748441,139.2394179,0.9817760282690927,2025-10-02T04:58:38.795352
+2625,Finally got medication for my flu.,Japan,36.5748441,139.2394179,0.9787100152246726,2025-10-02T04:58:38.795352
+1699,I've been feeling really sick with flu all week. Anyone have any tips?,USA,39.7837304,-100.445882,0.9744477115672598,2025-10-02T04:58:38.795352
+6526,Finally got medication for my flu.,USA,39.7837304,-100.445882,0.9787100152246726,2025-10-02T04:58:38.795352
+6464,Anyone else suffering from flu lately?,USA,39.7837304,-100.445882,0.9813140457865343,2025-10-02T04:58:38.795352
+986,I can't believe I have flu.,France,46.603354,1.8883335,0.9848917335769743,2025-10-02T04:58:38.795352
+8079,I can't believe I have flu.,Brazil,-10.3333333,-53.2,0.9848917335769743,2025-10-02T04:58:38.795352
+5101,I can't believe I have flu.,France,46.603354,1.8883335,0.9848917335769743,2025-10-02T04:58:38.795352
+8529,Just got diagnosed with flu. Anyone have any advice?,Canada,61.0666922,-107.991707,0.9846049662686945,2025-10-02T04:58:38.796349
+3858,Having a rough time dealing with flu.,Japan,36.5748441,139.2394179,0.9876748096418181,2025-10-02T04:58:38.796349
+5665,"This flu is getting worse each day, any suggestions?",USA,39.7837304,-100.445882,0.966994932264708,2025-10-02T04:58:38.796349
+2760,"Doctor prescribed me new flu medication, hoping it helps.",Japan,36.5748441,139.2394179,0.9700850725625083,2025-10-02T04:58:38.796349
+2303,Having a rough time dealing with flu.,Australia,-24.7761086,134.755,0.9876748096418181,2025-10-02T04:58:38.796349
+2633,I've been feeling really sick with flu all week. Anyone have any tips?,France,46.603354,1.8883335,0.9744477115672598,2025-10-02T04:58:38.796349
+6848,My flu symptoms are just unbearable.,India,22.3511148,78.6677428,0.9836677060257492,2025-10-02T04:58:38.796349
+4728,"Ugh, I've had a flu all day. Anyone know any good remedies?",Australia,-24.7761086,134.755,0.9732780378763672,2025-10-02T04:58:38.796349
+7565,"Ugh, I've had a flu all day. Anyone know any good remedies?",India,22.3511148,78.6677428,0.9732780378763672,2025-10-02T04:58:38.796349
+1204,I can't believe I have flu.,France,46.603354,1.8883335,0.9848917335769743,2025-10-02T04:58:38.797351
+6968,"Ugh, I've had a flu all day. Anyone know any good remedies?",India,22.3511148,78.6677428,0.9732780378763672,2025-10-02T04:58:38.797351
+7810,"Ugh, I've had a flu all day. Anyone know any good remedies?",Canada,61.0666922,-107.991707,0.9732780378763672,2025-10-02T04:58:38.797351
+5827,My grandma just passed away from flu. RIP,Australia,-24.7761086,134.755,0.9768742177314759,2025-10-02T04:58:38.797351
+5630,Does anyone know good treatments for flu?,USA,39.7837304,-100.445882,0.972437829689869,2025-10-02T04:58:38.797351
+5442,"Ugh, I've had a flu all day. Anyone know any good remedies?",India,22.3511148,78.6677428,0.9732780378763672,2025-10-02T04:58:38.797351
+278,I can't believe I have flu.,Germany,51.1638175,10.4478313,0.9848917335769743,2025-10-02T04:58:38.797351
+1501,"This flu is getting worse each day, any suggestions?",UK,54.7023545,-3.2765753,0.966994932264708,2025-10-02T04:58:38.797351
+2160,"I've just been diagnosed with flu, looking for support.",Canada,61.0666922,-107.991707,0.9817760282690927,2025-10-02T04:58:38.798362
+8724,Does anyone know good treatments for flu?,USA,39.7837304,-100.445882,0.972437829689869,2025-10-02T04:58:38.798362
+6489,Does anyone know good treatments for flu?,Japan,36.5748441,139.2394179,0.972437829689869,2025-10-02T04:58:38.798362
+9353,Anyone else suffering from flu lately?,Germany,51.1638175,10.4478313,0.9813140457865343,2025-10-02T04:58:38.798362
+5778,Having a rough time dealing with flu.,Brazil,-10.3333333,-53.2,0.9876748096418181,2025-10-02T04:58:38.798362
+9789,"Doctor prescribed me new flu medication, hoping it helps.",India,22.3511148,78.6677428,0.9700850725625083,2025-10-02T04:58:38.798362
+4866,"Ugh, I've had a flu all day. Anyone know any good remedies?",USA,39.7837304,-100.445882,0.9732780378763672,2025-10-02T04:58:38.798362
+541,Finally got medication for my flu.,India,22.3511148,78.6677428,0.9787100152246726,2025-10-02T04:58:38.798362
+5980,"Doctor prescribed me new flu medication, hoping it helps.",South Africa,-28.8166236,24.991639,0.9700850725625083,2025-10-02T04:58:38.798362
+9125,Does anyone know good treatments for flu?,UK,54.7023545,-3.2765753,0.972437829689869,2025-10-02T04:58:38.799355
+2222,Having a rough time dealing with flu.,UK,54.7023545,-3.2765753,0.9876748096418181,2025-10-02T04:58:38.799355
+6862,I've been feeling really sick with flu all week. Anyone have any tips?,India,22.3511148,78.6677428,0.9744477115672598,2025-10-02T04:58:38.799355
+3083,Diagnosed with flu and really don't know what to do.,USA,39.7837304,-100.445882,0.9705634518097921,2025-10-02T04:58:38.799355
+1949,"Ugh, I've had a flu all day. Anyone know any good remedies?",Germany,51.1638175,10.4478313,0.9732780378763672,2025-10-02T04:58:38.799355
+2061,"Ugh, I've had a flu all day. Anyone know any good remedies?",India,22.3511148,78.6677428,0.9732780378763672,2025-10-02T04:58:38.799355
+3491,Diagnosed with flu and really don't know what to do.,Germany,51.1638175,10.4478313,0.9705634518097921,2025-10-02T04:58:38.799355
+5124,"Doctor prescribed me new flu medication, hoping it helps.",Brazil,-10.3333333,-53.2,0.9700850725625083,2025-10-02T04:58:38.799355
+2767,Just got diagnosed with flu. Anyone have any advice?,Australia,-24.7761086,134.755,0.9846049662686945,2025-10-02T04:58:38.799355
+6741,Finally got medication for my flu.,India,22.3511148,78.6677428,0.9787100152246726,2025-10-02T04:58:38.800348
+9298,Diagnosed with flu and really don't know what to do.,Brazil,-10.3333333,-53.2,0.9705634518097921,2025-10-02T04:58:38.800348
+2161,"This flu is getting worse each day, any suggestions?",Canada,61.0666922,-107.991707,0.966994932264708,2025-10-02T04:58:38.800348
+5429,I can't believe I have flu.,USA,39.7837304,-100.445882,0.9848917335769743,2025-10-02T04:58:38.800348
+3915,Just got diagnosed with flu. Anyone have any advice?,UK,54.7023545,-3.2765753,0.9846049662686945,2025-10-02T04:58:38.800348
+627,"This flu is getting worse each day, any suggestions?",UK,54.7023545,-3.2765753,0.966994932264708,2025-10-02T04:58:38.800348
+847,"Doctor prescribed me new flu medication, hoping it helps.",Canada,61.0666922,-107.991707,0.9700850725625083,2025-10-02T04:58:38.800348
+294,Diagnosed with flu and really don't know what to do.,Brazil,-10.3333333,-53.2,0.9705634518097921,2025-10-02T04:58:38.800348
+6122,Finally got medication for my flu.,France,46.603354,1.8883335,0.9787100152246726,2025-10-02T04:58:38.800348
+2294,"Ugh, I've had a flu all day. Anyone know any good remedies?",France,46.603354,1.8883335,0.9732780378763672,2025-10-02T04:58:38.801348
+1873,I've been feeling really sick with flu all week. Anyone have any tips?,France,46.603354,1.8883335,0.9744477115672598,2025-10-02T04:58:38.801348
+3671,My flu symptoms are just unbearable.,India,22.3511148,78.6677428,0.9836677060257492,2025-10-02T04:58:38.801348
+7932,Having a rough time dealing with flu.,France,46.603354,1.8883335,0.9876748096418181,2025-10-02T04:58:38.801348
+3510,"I've just been diagnosed with flu, looking for support.",Canada,61.0666922,-107.991707,0.9817760282690927,2025-10-02T04:58:38.801348
+703,I can't believe I have flu.,UK,54.7023545,-3.2765753,0.9848917335769743,2025-10-02T04:58:38.801348
+774,Having a rough time dealing with flu.,South Africa,-28.8166236,24.991639,0.9876748096418181,2025-10-02T04:58:38.801348
+3279,Diagnosed with flu and really don't know what to do.,South Africa,-28.8166236,24.991639,0.9705634518097921,2025-10-02T04:58:38.801348
+750,I can't believe I have flu.,France,46.603354,1.8883335,0.9848917335769743,2025-10-02T04:58:38.801348
+3951,I can't believe I have flu.,Australia,-24.7761086,134.755,0.9848917335769743,2025-10-02T04:58:38.802347
+8737,Does anyone know good treatments for flu?,France,46.603354,1.8883335,0.972437829689869,2025-10-02T04:58:38.802347
+4538,"Ugh, I've had a flu all day. Anyone know any good remedies?",France,46.603354,1.8883335,0.9732780378763672,2025-10-02T04:58:38.802347
+8606,Having a rough time dealing with flu.,Canada,61.0666922,-107.991707,0.9876748096418181,2025-10-02T04:58:38.802347
+3804,Anyone else suffering from flu lately?,France,46.603354,1.8883335,0.9813140457865343,2025-10-02T04:58:38.802347
+7272,I've been feeling really sick with flu all week. Anyone have any tips?,USA,39.7837304,-100.445882,0.9744477115672598,2025-10-02T04:58:38.802347
+3195,Finally got medication for my flu.,UK,54.7023545,-3.2765753,0.9787100152246726,2025-10-02T04:58:38.802347
+39,"I've just been diagnosed with flu, looking for support.",Germany,51.1638175,10.4478313,0.9817760282690927,2025-10-02T04:58:38.802347
+2644,Does anyone know good treatments for flu?,Australia,-24.7761086,134.755,0.972437829689869,2025-10-02T04:58:38.802347
+9523,Diagnosed with flu and really don't know what to do.,Canada,61.0666922,-107.991707,0.9705634518097921,2025-10-02T04:58:38.803348
+913,"Ugh, I've had a flu all day. Anyone know any good remedies?",Brazil,-10.3333333,-53.2,0.9732780378763672,2025-10-02T04:58:38.803348
+864,Having a rough time dealing with flu.,USA,39.7837304,-100.445882,0.9876748096418181,2025-10-02T04:58:38.803348
+8541,Diagnosed with flu and really don't know what to do.,Japan,36.5748441,139.2394179,0.9705634518097921,2025-10-02T04:58:38.803348
+9953,My grandma just passed away from flu. RIP,Canada,61.0666922,-107.991707,0.9768742177314759,2025-10-02T04:58:38.803348
+2703,I can't believe I have flu.,France,46.603354,1.8883335,0.9848917335769743,2025-10-02T04:58:38.803348
+5389,Just got diagnosed with flu. Anyone have any advice?,UK,54.7023545,-3.2765753,0.9846049662686945,2025-10-02T04:58:38.803348
+9013,"Doctor prescribed me new flu medication, hoping it helps.",Brazil,-10.3333333,-53.2,0.9700850725625083,2025-10-02T04:58:38.803348
+2430,"This flu is getting worse each day, any suggestions?",Canada,61.0666922,-107.991707,0.966994932264708,2025-10-02T04:58:38.803348
+2361,Just got diagnosed with flu. Anyone have any advice?,France,46.603354,1.8883335,0.9846049662686945,2025-10-02T04:58:38.804358
+5282,Finally got medication for my flu.,Brazil,-10.3333333,-53.2,0.9787100152246726,2025-10-02T04:58:38.804358
+4387,"Doctor prescribed me new flu medication, hoping it helps.",Germany,51.1638175,10.4478313,0.9700850725625083,2025-10-02T04:58:38.804358
+9446,I can't believe I have flu.,USA,39.7837304,-100.445882,0.9848917335769743,2025-10-02T04:58:38.804358
+4392,My grandma just passed away from flu. RIP,Canada,61.0666922,-107.991707,0.9768742177314759,2025-10-02T04:58:38.804358
+9056,"Doctor prescribed me new flu medication, hoping it helps.",Brazil,-10.3333333,-53.2,0.9700850725625083,2025-10-02T04:58:38.804358
+5468,My grandma just passed away from flu. RIP,USA,39.7837304,-100.445882,0.9768742177314759,2025-10-02T04:58:38.804358
+1032,Diagnosed with flu and really don't know what to do.,Australia,-24.7761086,134.755,0.9705634518097921,2025-10-02T04:58:38.804358
+8330,I can't believe I have flu.,India,22.3511148,78.6677428,0.9848917335769743,2025-10-02T04:58:38.804358
+2169,"This flu is getting worse each day, any suggestions?",Japan,36.5748441,139.2394179,0.966994932264708,2025-10-02T04:58:38.805355
+3896,Finally got medication for my flu.,Germany,51.1638175,10.4478313,0.9787100152246726,2025-10-02T04:58:38.805355
+2470,"This flu is getting worse each day, any suggestions?",Germany,51.1638175,10.4478313,0.966994932264708,2025-10-02T04:58:38.805355
+5519,"Ugh, I've had a flu all day. Anyone know any good remedies?",USA,39.7837304,-100.445882,0.9732780378763672,2025-10-02T04:58:38.805355
+102,"Doctor prescribed me new flu medication, hoping it helps.",South Africa,-28.8166236,24.991639,0.9700850725625083,2025-10-02T04:58:38.805355
+5949,Does anyone know good treatments for flu?,South Africa,-28.8166236,24.991639,0.972437829689869,2025-10-02T04:58:38.805355
+1828,Does anyone know good treatments for flu?,India,22.3511148,78.6677428,0.972437829689869,2025-10-02T04:58:38.805355
+8976,Finally got medication for my flu.,India,22.3511148,78.6677428,0.9787100152246726,2025-10-02T04:58:38.805355
+737,My grandma just passed away from flu. RIP,USA,39.7837304,-100.445882,0.9768742177314759,2025-10-02T04:58:38.805355
+4328,Does anyone know good treatments for flu?,Canada,61.0666922,-107.991707,0.972437829689869,2025-10-02T04:58:38.806347
+4924,"Ugh, I've had a flu all day. Anyone know any good remedies?",Brazil,-10.3333333,-53.2,0.9732780378763672,2025-10-02T04:58:38.806347
+8593,"Ugh, I've had a flu all day. Anyone know any good remedies?",South Africa,-28.8166236,24.991639,0.9732780378763672,2025-10-02T04:58:38.806347
+2086,I've been feeling really sick with flu all week. Anyone have any tips?,USA,39.7837304,-100.445882,0.9744477115672598,2025-10-02T04:58:38.806347
+3311,I've been feeling really sick with flu all week. Anyone have any tips?,Brazil,-10.3333333,-53.2,0.9744477115672598,2025-10-02T04:58:38.806347
+1908,My flu symptoms are just unbearable.,Japan,36.5748441,139.2394179,0.9836677060257492,2025-10-02T04:58:38.806347
+7444,"Doctor prescribed me new flu medication, hoping it helps.",Japan,36.5748441,139.2394179,0.9700850725625083,2025-10-02T04:58:38.806347
+5233,Does anyone know good treatments for flu?,Australia,-24.7761086,134.755,0.972437829689869,2025-10-02T04:58:38.806347
+4797,"This flu is getting worse each day, any suggestions?",Germany,51.1638175,10.4478313,0.966994932264708,2025-10-02T04:58:38.806347
+1982,Just got diagnosed with flu. Anyone have any advice?,Canada,61.0666922,-107.991707,0.9846049662686945,2025-10-02T04:58:38.807348
+8939,Finally got medication for my flu.,UK,54.7023545,-3.2765753,0.9787100152246726,2025-10-02T04:58:38.807348
+5290,Having a rough time dealing with flu.,USA,39.7837304,-100.445882,0.9876748096418181,2025-10-02T04:58:38.807348
+5351,Having a rough time dealing with flu.,UK,54.7023545,-3.2765753,0.9876748096418181,2025-10-02T04:58:38.807348
+8322,Having a rough time dealing with flu.,South Africa,-28.8166236,24.991639,0.9876748096418181,2025-10-02T04:58:38.807348
+1645,Does anyone know good treatments for flu?,Germany,51.1638175,10.4478313,0.972437829689869,2025-10-02T04:58:38.807348
+9572,Having a rough time dealing with flu.,UK,54.7023545,-3.2765753,0.9876748096418181,2025-10-02T04:58:38.807348
+4500,I can't believe I have flu.,Germany,51.1638175,10.4478313,0.9848917335769743,2025-10-02T04:58:38.807348
+4165,Having a rough time dealing with flu.,Canada,61.0666922,-107.991707,0.9876748096418181,2025-10-02T04:58:38.807348
+4917,My grandma just passed away from flu. RIP,Japan,36.5748441,139.2394179,0.9768742177314759,2025-10-02T04:58:38.808345
+9684,Does anyone know good treatments for flu?,USA,39.7837304,-100.445882,0.972437829689869,2025-10-02T04:58:38.808345
+8602,I've been feeling really sick with flu all week. Anyone have any tips?,UK,54.7023545,-3.2765753,0.9744477115672598,2025-10-02T04:58:38.808345
+4232,Finally got medication for my flu.,India,22.3511148,78.6677428,0.9787100152246726,2025-10-02T04:58:38.808345
+82,Does anyone know good treatments for flu?,Brazil,-10.3333333,-53.2,0.972437829689869,2025-10-02T04:58:38.808345
+9414,"Ugh, I've had a flu all day. Anyone know any good remedies?",UK,54.7023545,-3.2765753,0.9732780378763672,2025-10-02T04:58:38.808345
+1391,I can't believe I have flu.,Japan,36.5748441,139.2394179,0.9848917335769743,2025-10-02T04:58:38.809275
+3229,Just got diagnosed with flu. Anyone have any advice?,Canada,61.0666922,-107.991707,0.9846049662686945,2025-10-02T04:58:38.809275
+5493,"Ugh, I've had a flu all day. Anyone know any good remedies?",Germany,51.1638175,10.4478313,0.9732780378763672,2025-10-02T04:58:38.809275
+1961,Diagnosed with flu and really don't know what to do.,India,22.3511148,78.6677428,0.9705634518097921,2025-10-02T04:58:38.809275
+2861,My flu symptoms are just unbearable.,UK,54.7023545,-3.2765753,0.9836677060257492,2025-10-02T04:58:38.809275
+8621,"I've just been diagnosed with flu, looking for support.",UK,54.7023545,-3.2765753,0.9817760282690927,2025-10-02T04:58:38.809275
+4535,My grandma just passed away from flu. RIP,USA,39.7837304,-100.445882,0.9768742177314759,2025-10-02T04:58:38.809275
+8097,"This flu is getting worse each day, any suggestions?",Canada,61.0666922,-107.991707,0.966994932264708,2025-10-02T04:58:38.809275
+3618,Just got diagnosed with flu. Anyone have any advice?,UK,54.7023545,-3.2765753,0.9846049662686945,2025-10-02T04:58:38.809275
+8120,Finally got medication for my flu.,South Africa,-28.8166236,24.991639,0.9787100152246726,2025-10-02T04:58:38.810275
+7302,"I've just been diagnosed with flu, looking for support.",Australia,-24.7761086,134.755,0.9817760282690927,2025-10-02T04:58:38.810275
+3795,"Ugh, I've had a flu all day. Anyone know any good remedies?",Australia,-24.7761086,134.755,0.9732780378763672,2025-10-02T04:58:38.810275
+5863,Does anyone know good treatments for flu?,Australia,-24.7761086,134.755,0.972437829689869,2025-10-02T04:58:38.810275
+9567,Having a rough time dealing with flu.,Canada,61.0666922,-107.991707,0.9876748096418181,2025-10-02T04:58:38.810275
+5800,"Ugh, I've had a flu all day. Anyone know any good remedies?",UK,54.7023545,-3.2765753,0.9732780378763672,2025-10-02T04:58:38.810275
+4670,"Doctor prescribed me new flu medication, hoping it helps.",UK,54.7023545,-3.2765753,0.9700850725625083,2025-10-02T04:58:38.810275
+5393,I can't believe I have flu.,Canada,61.0666922,-107.991707,0.9848917335769743,2025-10-02T04:58:38.810275
+5914,Just got diagnosed with flu. Anyone have any advice?,Japan,36.5748441,139.2394179,0.9846049662686945,2025-10-02T04:58:38.810275
+7290,Just got diagnosed with flu. Anyone have any advice?,UK,54.7023545,-3.2765753,0.9846049662686945,2025-10-02T04:58:38.811276
+8578,Finally got medication for my flu.,Canada,61.0666922,-107.991707,0.9787100152246726,2025-10-02T04:58:38.811276
+1493,I can't believe I have flu.,Australia,-24.7761086,134.755,0.9848917335769743,2025-10-02T04:58:38.811276
+1992,"Ugh, I've had a flu all day. Anyone know any good remedies?",Canada,61.0666922,-107.991707,0.9732780378763672,2025-10-02T04:58:38.811276
+4046,Having a rough time dealing with flu.,France,46.603354,1.8883335,0.9876748096418181,2025-10-02T04:58:38.811276
+9065,"This flu is getting worse each day, any suggestions?",Australia,-24.7761086,134.755,0.966994932264708,2025-10-02T04:58:38.811276
+1909,Diagnosed with flu and really don't know what to do.,Germany,51.1638175,10.4478313,0.9705634518097921,2025-10-02T04:58:38.811276
+7980,"Doctor prescribed me new flu medication, hoping it helps.",South Africa,-28.8166236,24.991639,0.9700850725625083,2025-10-02T04:58:38.811276
+724,Finally got medication for my flu.,South Africa,-28.8166236,24.991639,0.9787100152246726,2025-10-02T04:58:38.811276
+1310,"Doctor prescribed me new flu medication, hoping it helps.",India,22.3511148,78.6677428,0.9700850725625083,2025-10-02T04:58:38.812275
+2593,"Doctor prescribed me new flu medication, hoping it helps.",USA,39.7837304,-100.445882,0.9700850725625083,2025-10-02T04:58:38.812275
+3841,"Doctor prescribed me new flu medication, hoping it helps.",Australia,-24.7761086,134.755,0.9700850725625083,2025-10-02T04:58:38.812275
+3693,I've been feeling really sick with flu all week. Anyone have any tips?,UK,54.7023545,-3.2765753,0.9744477115672598,2025-10-02T04:58:38.812275
+6133,My flu symptoms are just unbearable.,France,46.603354,1.8883335,0.9836677060257492,2025-10-02T04:58:38.812275
+5414,Having a rough time dealing with flu.,South Africa,-28.8166236,24.991639,0.9876748096418181,2025-10-02T04:58:38.812275
+354,Just got diagnosed with flu. Anyone have any advice?,UK,54.7023545,-3.2765753,0.9846049662686945,2025-10-02T04:58:38.812275
+3857,Diagnosed with flu and really don't know what to do.,South Africa,-28.8166236,24.991639,0.9705634518097921,2025-10-02T04:58:38.812275
+1175,I can't believe I have flu.,Canada,61.0666922,-107.991707,0.9848917335769743,2025-10-02T04:58:38.812275
+5740,"I've just been diagnosed with flu, looking for support.",USA,39.7837304,-100.445882,0.9817760282690927,2025-10-02T04:58:38.813276
+2647,My flu symptoms are just unbearable.,Canada,61.0666922,-107.991707,0.9836677060257492,2025-10-02T04:58:38.813276
+3669,Does anyone know good treatments for flu?,India,22.3511148,78.6677428,0.972437829689869,2025-10-02T04:58:38.813276
+4766,My flu symptoms are just unbearable.,UK,54.7023545,-3.2765753,0.9836677060257492,2025-10-02T04:58:38.813276
+6203,Having a rough time dealing with flu.,Canada,61.0666922,-107.991707,0.9876748096418181,2025-10-02T04:58:38.813276
+4776,"Ugh, I've had a flu all day. Anyone know any good remedies?",Japan,36.5748441,139.2394179,0.9732780378763672,2025-10-02T04:58:38.813276
+8221,I can't believe I have flu.,France,46.603354,1.8883335,0.9848917335769743,2025-10-02T04:58:38.813276
+7861,"Doctor prescribed me new flu medication, hoping it helps.",Canada,61.0666922,-107.991707,0.9700850725625083,2025-10-02T04:58:38.813276
+15,Anyone else suffering from flu lately?,Australia,-24.7761086,134.755,0.9813140457865343,2025-10-02T04:58:38.813276
+4873,Anyone else suffering from flu lately?,UK,54.7023545,-3.2765753,0.9813140457865343,2025-10-02T04:58:38.814275
+3253,I can't believe I have flu.,Japan,36.5748441,139.2394179,0.9848917335769743,2025-10-02T04:58:38.814275
+3447,I can't believe I have flu.,South Africa,-28.8166236,24.991639,0.9848917335769743,2025-10-02T04:58:38.814275
+2722,"This flu is getting worse each day, any suggestions?",South Africa,-28.8166236,24.991639,0.966994932264708,2025-10-02T04:58:38.814275
+7283,"Doctor prescribed me new flu medication, hoping it helps.",USA,39.7837304,-100.445882,0.9700850725625083,2025-10-02T04:58:38.814275
+9862,I can't believe I have flu.,South Africa,-28.8166236,24.991639,0.9848917335769743,2025-10-02T04:58:38.814275
+4644,Having a rough time dealing with flu.,Japan,36.5748441,139.2394179,0.9876748096418181,2025-10-02T04:58:38.814275
+5402,"I've just been diagnosed with flu, looking for support.",France,46.603354,1.8883335,0.9817760282690927,2025-10-02T04:58:38.814275
+9559,"Doctor prescribed me new flu medication, hoping it helps.",France,46.603354,1.8883335,0.9700850725625083,2025-10-02T04:58:38.815276
+7956,Finally got medication for my flu.,Germany,51.1638175,10.4478313,0.9787100152246726,2025-10-02T04:58:38.815276
+1601,"I've just been diagnosed with flu, looking for support.",India,22.3511148,78.6677428,0.9817760282690927,2025-10-02T04:58:38.815276
+1090,I've been feeling really sick with flu all week. Anyone have any tips?,Germany,51.1638175,10.4478313,0.9744477115672598,2025-10-02T04:58:38.815276
+4514,I've been feeling really sick with flu all week. Anyone have any tips?,Australia,-24.7761086,134.755,0.9744477115672598,2025-10-02T04:58:38.815276
+4705,Does anyone know good treatments for flu?,South Africa,-28.8166236,24.991639,0.972437829689869,2025-10-02T04:58:38.815276
+5613,"This flu is getting worse each day, any suggestions?",UK,54.7023545,-3.2765753,0.966994932264708,2025-10-02T04:58:38.815276
+9273,My flu symptoms are just unbearable.,Japan,36.5748441,139.2394179,0.9836677060257492,2025-10-02T04:58:38.815276
+810,My flu symptoms are just unbearable.,Canada,61.0666922,-107.991707,0.9836677060257492,2025-10-02T04:58:38.815276
+9630,Does anyone know good treatments for flu?,UK,54.7023545,-3.2765753,0.972437829689869,2025-10-02T04:58:38.816275
+1675,"This flu is getting worse each day, any suggestions?",Australia,-24.7761086,134.755,0.966994932264708,2025-10-02T04:58:38.816275
+3288,"I've just been diagnosed with flu, looking for support.",Brazil,-10.3333333,-53.2,0.9817760282690927,2025-10-02T04:58:38.816275
+4673,I've been feeling really sick with flu all week. Anyone have any tips?,Brazil,-10.3333333,-53.2,0.9744477115672598,2025-10-02T04:58:38.816275
+2403,I can't believe I have flu.,Brazil,-10.3333333,-53.2,0.9848917335769743,2025-10-02T04:58:38.816275
+9555,Finally got medication for my flu.,UK,54.7023545,-3.2765753,0.9787100152246726,2025-10-02T04:58:38.816275
+9190,I can't believe I have flu.,Japan,36.5748441,139.2394179,0.9848917335769743,2025-10-02T04:58:38.816275
+617,I can't believe I have flu.,Brazil,-10.3333333,-53.2,0.9848917335769743,2025-10-02T04:58:38.816275
+2514,Does anyone know good treatments for flu?,Brazil,-10.3333333,-53.2,0.972437829689869,2025-10-02T04:58:38.816275
+1151,Having a rough time dealing with flu.,Australia,-24.7761086,134.755,0.9876748096418181,2025-10-02T04:58:38.817275
+2583,Having a rough time dealing with flu.,France,46.603354,1.8883335,0.9876748096418181,2025-10-02T04:58:38.817275
+4739,Having a rough time dealing with flu.,USA,39.7837304,-100.445882,0.9876748096418181,2025-10-02T04:58:38.817275
+2791,Just got diagnosed with flu. Anyone have any advice?,UK,54.7023545,-3.2765753,0.9846049662686945,2025-10-02T04:58:38.817275
+1280,Finally got medication for my flu.,India,22.3511148,78.6677428,0.9787100152246726,2025-10-02T04:58:38.817275
+4748,Anyone else suffering from flu lately?,Brazil,-10.3333333,-53.2,0.9813140457865343,2025-10-02T04:58:38.817275
+8027,Having a rough time dealing with flu.,Brazil,-10.3333333,-53.2,0.9876748096418181,2025-10-02T04:58:38.817275
+6528,Does anyone know good treatments for flu?,Australia,-24.7761086,134.755,0.972437829689869,2025-10-02T04:58:38.817275
+1192,"Ugh, I've had a flu all day. Anyone know any good remedies?",USA,39.7837304,-100.445882,0.9732780378763672,2025-10-02T04:58:38.817275
+2982,My grandma just passed away from flu. RIP,South Africa,-28.8166236,24.991639,0.9768742177314759,2025-10-02T04:58:38.818275
+6921,Diagnosed with flu and really don't know what to do.,Germany,51.1638175,10.4478313,0.9705634518097921,2025-10-02T04:58:38.818275
+1495,My grandma just passed away from flu. RIP,Japan,36.5748441,139.2394179,0.9768742177314759,2025-10-02T04:58:38.818275
+277,Finally got medication for my flu.,India,22.3511148,78.6677428,0.9787100152246726,2025-10-02T04:58:38.818275
+6123,"This flu is getting worse each day, any suggestions?",Germany,51.1638175,10.4478313,0.966994932264708,2025-10-02T04:58:38.818275
+1786,Having a rough time dealing with flu.,Australia,-24.7761086,134.755,0.9876748096418181,2025-10-02T04:58:38.818275
+6116,Having a rough time dealing with flu.,Japan,36.5748441,139.2394179,0.9876748096418181,2025-10-02T04:58:38.818275
+7623,"Ugh, I've had a flu all day. Anyone know any good remedies?",Japan,36.5748441,139.2394179,0.9732780378763672,2025-10-02T04:58:38.818275
+3898,Does anyone know good treatments for flu?,USA,39.7837304,-100.445882,0.972437829689869,2025-10-02T04:58:38.818275
+7156,I've been feeling really sick with flu all week. Anyone have any tips?,USA,39.7837304,-100.445882,0.9744477115672598,2025-10-02T04:58:38.819346
+1569,My grandma just passed away from flu. RIP,India,22.3511148,78.6677428,0.9768742177314759,2025-10-02T04:58:38.819346
+5103,"Doctor prescribed me new flu medication, hoping it helps.",Japan,36.5748441,139.2394179,0.9700850725625083,2025-10-02T04:58:38.819346
+1225,Finally got medication for my flu.,Australia,-24.7761086,134.755,0.9787100152246726,2025-10-02T04:58:38.819346
+1620,Diagnosed with flu and really don't know what to do.,India,22.3511148,78.6677428,0.9705634518097921,2025-10-02T04:58:38.819346
+57,"This flu is getting worse each day, any suggestions?",USA,39.7837304,-100.445882,0.966994932264708,2025-10-02T04:58:38.819346
+6529,"This flu is getting worse each day, any suggestions?",Germany,51.1638175,10.4478313,0.966994932264708,2025-10-02T04:58:38.819346
+4936,"Doctor prescribed me new flu medication, hoping it helps.",India,22.3511148,78.6677428,0.9700850725625083,2025-10-02T04:58:38.819346
+6653,Having a rough time dealing with flu.,Brazil,-10.3333333,-53.2,0.9876748096418181,2025-10-02T04:58:38.819346
+5240,"Doctor prescribed me new flu medication, hoping it helps.",Japan,36.5748441,139.2394179,0.9700850725625083,2025-10-02T04:58:38.820346
+655,I've been feeling really sick with flu all week. Anyone have any tips?,South Africa,-28.8166236,24.991639,0.9744477115672598,2025-10-02T04:58:38.820346
+7033,"Ugh, I've had a flu all day. Anyone know any good remedies?",India,22.3511148,78.6677428,0.9732780378763672,2025-10-02T04:58:38.820346
+6278,Does anyone know good treatments for flu?,India,22.3511148,78.6677428,0.972437829689869,2025-10-02T04:58:38.820346
+2071,Diagnosed with flu and really don't know what to do.,USA,39.7837304,-100.445882,0.9705634518097921,2025-10-02T04:58:38.820346
+1291,Anyone else suffering from flu lately?,Canada,61.0666922,-107.991707,0.9813140457865343,2025-10-02T04:58:38.820346
+8279,"Doctor prescribed me new flu medication, hoping it helps.",Germany,51.1638175,10.4478313,0.9700850725625083,2025-10-02T04:58:38.820346
+2058,Diagnosed with flu and really don't know what to do.,South Africa,-28.8166236,24.991639,0.9705634518097921,2025-10-02T04:58:38.820346
+1948,My flu symptoms are just unbearable.,Japan,36.5748441,139.2394179,0.9836677060257492,2025-10-02T04:58:38.820346
+1917,My grandma just passed away from flu. RIP,USA,39.7837304,-100.445882,0.9768742177314759,2025-10-02T04:58:38.821349
+6755,I've been feeling really sick with flu all week. Anyone have any tips?,UK,54.7023545,-3.2765753,0.9744477115672598,2025-10-02T04:58:38.821349
+1167,My grandma just passed away from flu. RIP,Brazil,-10.3333333,-53.2,0.9768742177314759,2025-10-02T04:58:38.821349
+9963,"Doctor prescribed me new flu medication, hoping it helps.",Australia,-24.7761086,134.755,0.9700850725625083,2025-10-02T04:58:38.821349
+8353,I've been feeling really sick with flu all week. Anyone have any tips?,Germany,51.1638175,10.4478313,0.9744477115672598,2025-10-02T04:58:38.821349
+8626,"I've just been diagnosed with flu, looking for support.",Australia,-24.7761086,134.755,0.9817760282690927,2025-10-02T04:58:38.821349
+3793,"Doctor prescribed me new flu medication, hoping it helps.",France,46.603354,1.8883335,0.9700850725625083,2025-10-02T04:58:38.822345
+1708,I can't believe I have flu.,Brazil,-10.3333333,-53.2,0.9848917335769743,2025-10-02T04:58:38.822345
+344,Having a rough time dealing with flu.,USA,39.7837304,-100.445882,0.9876748096418181,2025-10-02T04:58:38.822345
+8370,"I've just been diagnosed with flu, looking for support.",South Africa,-28.8166236,24.991639,0.9817760282690927,2025-10-02T04:58:38.822345
+979,I've been feeling really sick with flu all week. Anyone have any tips?,Japan,36.5748441,139.2394179,0.9744477115672598,2025-10-02T04:58:38.822345
+5990,Does anyone know good treatments for flu?,Canada,61.0666922,-107.991707,0.972437829689869,2025-10-02T04:58:38.822345
+460,My grandma just passed away from flu. RIP,Australia,-24.7761086,134.755,0.9768742177314759,2025-10-02T04:58:38.822345
+9018,"Ugh, I've had a flu all day. Anyone know any good remedies?",Germany,51.1638175,10.4478313,0.9732780378763672,2025-10-02T04:58:38.822345

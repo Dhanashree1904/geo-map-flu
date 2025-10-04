@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flu Outbreak Geo-Mapping</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h2>Flu Outbreak Geo-Mapping</h2>
+    <form method="POST" action="/predict">
+        <label>Tweet Text:</label><br>
+        <textarea name="text" required></textarea><br><br>
+
+        <label>Location:</label><br>
+        <input type="text" name="location" required><br><br>
+
+        <button type="submit">Predict</button>
+    </form>
+
+    {% if text %}
+        <h3>Result:</h3>
+        <p><b>Tweet:</b> {{ text }}</p>
+        <p><b>Location:</b> {{ location }}</p>
+        <p><b>Probability of Flu:</b> {{ flu_proba }}</p>
+        <p><b>Prediction:</b> {{ 'Flu-related' if pred==1 else 'Not Flu-related' }}</p>
+        <p><b>Mapped:</b> {{ mapped }}</p>
+        {% if map_html %}
+            <h3>Map:</h3>
+            {{ map_html | safe }}
+        {% endif %}
+    {% endif %}
+</body>
+</html>
